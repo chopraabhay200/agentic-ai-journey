@@ -22,3 +22,4 @@ response.raise_for_status()
 data = response.json()
 print(f"Pune: {data['main']['temp']}°C, {data['weather'][0]['description']}")
 # print(response.json())
+#this is a test comment
